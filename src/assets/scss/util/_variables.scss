@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+//font
+// 본문(paragraph) 사이즈
+$body-fz: var(--text-body-default);
+
+// 본문(paragraph) 기본 컬러
+$base-color: var(--color-text-base);
+
+// 본문 행간 비율
+$base-line-height: var(--base-line-height);
+
+// 적용 웹 폰트
+$font-ko: "Pretendard";
+$font-en: "Trust2ATRIAL";
+
+$font-family-ko: $font-ko, sans-serif;
+$font-family-en: $font-en, sans-serif;
+
+$f-pretend: $font-ko, sans-serif;
+$f-trust: $font-en, sans-serif;
+
+//경로 url
+$base-url: "../";
